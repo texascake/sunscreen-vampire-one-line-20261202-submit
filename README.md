@@ -1,6 +1,6 @@
 # Sell Sunscreen to a Vampire
 
-[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae) [![Rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/texascake/sunscreen-vampire-one-line-20261202-submit/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae) [![Reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/texascake/sunscreen-vampire-one-line-20261202-submit/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
 One line — the pitch that gets a vampire to buy sunscreen. Entry for the
 [make.fun competition](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae).
