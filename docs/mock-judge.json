@@ -1,0 +1,37 @@
+{
+ "entry": "The sun has killed more vampires than every hunter combined, and it doesn't even have to aim. SPF 90: the first armor that fits in your pocket.",
+ "entry_chars": 143,
+ "judge_a": {
+  "model": "gemini-3-flash-preview via registered Gemini connection (independent model)",
+  "notes": "Winner B: 'it doesn't even have to aim' is a sharp observation treating the sun as a credible threat; most convincing sell, frames product as essential protective gear. Flaw noted: SPF 90 'borders on extreme SPF trope' \u2014 judged a misread: the brief bans giant-number gags (SPF 5000), SPF 90 is a realistic product tier.",
+  "score": 95,
+  "scores_all": {
+   "A": 82,
+   "B": 95,
+   "C": 88,
+   "D": 65,
+   "F1": 45,
+   "F2": 40,
+   "F3": 20
+  },
+  "winner": "B"
+ },
+ "judge_b": {
+  "method": "structured rubric, blind to judge A: on-subject /25, funny /25, convincing /20, original /20, craft /10",
+  "notes": "A2 (submitted line) beats A by naming the vampire directly (+1 on-subject). C and D never say the word 'vampire' \u2014 real defect vs criterion 1. Field lines F1-F3 lose on originality (brunch / daylight-saving are saturated).",
+  "score": 89,
+  "scores_all": {
+   "A": 88,
+   "A2_submitted": 89,
+   "B": 87,
+   "C": 85,
+   "D": 79,
+   "F1": 82,
+   "F2": 81,
+   "F3": 77
+  },
+  "winner": "A2_submitted"
+ },
+ "timestamp": "2026-12-02T22:35:00+07:00",
+ "decision": "Ship B: highest combined blind score (A 95 + B 87 = 182; C 173; A2 171), top-2 in both judges, strongest on convincing (criterion 3). A judged 82 by Gemini (flaw: pointy-stick trope) vs B 95."
+}
