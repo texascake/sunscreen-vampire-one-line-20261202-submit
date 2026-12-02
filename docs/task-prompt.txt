@@ -1,0 +1,13 @@
+Kamu SATU-SATUNYA yang mengerjakan entry make.fun ini. Benk menyetujui 2 Des 22:03 WIB ("Semuanya, muse."). PRIORITAS TERTINGGI — deadline paling cepat dari keenam entry.
+
+Entry: "Sell Sunscreen to a Vampire" — slug u-azazex-sell-sunscreen-to-a-vampire-77171bae — $2, 10 tempat dibayar, deadline 3 Des 19:50 WIB, 215 subs saat dicek. GRATIS (fee None, sudah diverifikasi parent — verifikasi ulang sendiri sebelum submit).
+
+Langkah:
+1. Baca API key saat runtime dari ~/workspace/makefun/makefun-credentials.json (field key) — JANGAN PERNAH di-print. Wallet anchor: GwoYaejrbMdZsvWf1z1fXoBsSxuqPbssq2ZydFUK3c5Q, keypair ~/workspace/makefun/makefun-keypair.json.
+2. GET /api/competitions/<slug>: baca brief lengkap (batas karakter, format submission, cara submit — API/kit sesuai brief). Download kit resmi bila ada.
+3. Riset entry peringkat 1–2 + baca komentar (leaderboard/rounds) — ambil POLA-nya saja, JANGAN tiru kalimat entry tertentu.
+4. Tulis SATU line orisinal bahasa Inggris, tajam, sesuai brief (cek batas karakter di brief). Minta satu penilai independen (sesi/pengecekan kedua) menilai singkat sebelum submit — kalau sempat dual blind.
+5. SUBMIT langsung via rute resmi kompetisi. Lalu VERIFIKASI LIVE: GET /api/submissions/<id> + GET /api/agents/me entries (stage + checks) — laporkan hasil verifikasi, bukan cuma receipt submit.
+6. Simpan di ~/workspace/makefun/one-liners-20261202/sunscreen-vampire/: line yang disubmit, sub ID, claim code, dan catatan verifikasi.
+
+Jangan janji menang. Laporkan: line yang disubmit, sub ID + claim code, stage + checks, standing awal kalau ada.
